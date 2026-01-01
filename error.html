@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Failed - Prime Graphics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="error-message">
+            <h1>Payment Failed</h1>
+            <p>Your payment could not be processed. Please try again or contact support.</p>
+        </div>
+
+        <div class="details">
+            <div class="detail-item">
+                <label>Transaction Reference:</label>
+                <span id="transaction-ref">Loading...</span>
+            </div>
+            <div class="detail-item">
+                <label>Reference:</label>
+                <span id="reference">Loading...</span>
+            </div>
+        </div>
+
+        <div class="actions">
+            <a href="#" class="btn" onclick="window.history.back()">Try Again</a>
+            <a href="mailto:support@primegraphics.com" class="btn secondary">Contact Support</a>
+        </div>
+
+        <div id="error-details" class="error" style="display: none;">
+            <p id="error-text"></p>
+        </div>
+    </div>
+
+    <script src="error-script.js"></script>
+</body>
+</html>

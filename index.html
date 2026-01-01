@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Successful - Prime Graphics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="success-message">
+            <h1>Payment Successful</h1>
+            <p>Your payment has been processed successfully.</p>
+        </div>
+
+        <div class="details">
+            <div class="detail-item">
+                <label>Transaction Reference:</label>
+                <span id="transaction-ref">Loading...</span>
+            </div>
+            <div class="detail-item">
+                <label>Invoice Reference:</label>
+                <span id="invoice-ref">Loading...</span>
+            </div>
+            <div class="detail-item">
+                <label>Invoice Number:</label>
+                <span id="invoice-number">Loading...</span>
+            </div>
+            <div class="detail-item">
+                <label>Client/Business Name:</label>
+                <span id="client-name">Loading...</span>
+            </div>
+            <div class="detail-item" id="amount-section">
+                <label>Payment Amount:</label>
+                <span id="payment-amount">Loading...</span>
+            </div>
+            <div class="detail-item" id="date-section">
+                <label>Date:</label>
+                <span id="payment-date">Loading...</span>
+            </div>
+        </div>
+
+        <div class="actions">
+            <a id="download-btn" href="#" target="_blank" class="btn">Download Invoice PDF</a>
+        </div>
+
+        <div id="error-message" class="error" style="display: none;">
+            <p>Unable to load invoice details. Please contact support if this persists.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
